@@ -47,7 +47,7 @@ I am **Ridho Putra Aulia**, a passionate **Full-Stack Software Engineer** dedica
 [FOCUS] TypeScript • Next.js App Router • NestJS Microservices • PostgreSQL • Docker
 ```
 
-- 🔭 **Current Focus**: Architecting flagship platforms (**MindCare**, **Parenting1stKey**, **SmartVault**, **WarisanKU**, **Bookly**) & engineering AI systems (**JaSuKe**, **EchoCommand**).
+- 🔭 **Current Focus**: Architecting flagship platforms (**MindCare**, **Parenting1stKey**, **SmartVault**, **WarisanKU**, **Bookly**, **UrbanPulse**) & engineering AI systems (**JaSuKe**, **EchoCommand**).
 - ⚙️ **Core Values**: Scalability, strict type-safety, observability, and human-centric UI/UX.
 - 💡 **Open for Collaboration**: High-impact products, enterprise engineering teams, and visionary startup initiatives.
 
@@ -219,6 +219,24 @@ I am **Ridho Putra Aulia**, a passionate **Full-Stack Software Engineer** dedica
         <code>Laravel 12</code> <code>PHP 8.3</code><br>
         <code>PostgreSQL (Neon)</code> <code>Cloudinary</code><br>
         <code>Tailwind CSS</code> <code>Alpine.js</code>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/YogUNI/UrbanPulse">
+          <img src="./assets/projects/logo-urbanpulse.png" width="46" height="46" alt="UrbanPulse Logo" style="vertical-align: middle; border-radius: 8px;"/>
+        </a>
+        <br>
+        <b><a href="https://github.com/YogUNI/UrbanPulse">UrbanPulse</a></b><br>
+        <sub>Fullstack Engineer &amp; Geospatial AI Developer</sub>
+      </td>
+      <td>
+        Participatory <b>Web GIS &amp; spatial intelligence</b> platform for urban issue reporting with multi-portal isolation (Citizen, Admin, Officer). Features interactive <b>Leaflet GIS &amp; Three.js 3D Globe</b> mapping, PostGIS <code>ST_DWithin</code> 50m deduplication, automated <b>DBSCAN &amp; Convex Hull</b> hotspot clustering, <b>RandomForest</b> risk prediction, and <b>TSP 2-Opt</b> route optimization.
+      </td>
+      <td>
+        <code>React 19</code> <code>TypeScript</code><br>
+        <code>Express</code> <code>PostGIS</code><br>
+        <code>Python FastAPI</code> <code>Leaflet</code>
       </td>
     </tr>
     <tr>

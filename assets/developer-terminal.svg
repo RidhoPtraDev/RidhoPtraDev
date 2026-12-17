@@ -175,6 +175,7 @@
       <!-- Line 12 -->
       <text x="36" y="258">
         <tspan class="t-prop">healthcareAI</tspan>: [<tspan class="t-str">"MindCare"</tspan>, <tspan class="t-str">"Parenting1stKey"</tspan>],
+        <tspan class="t-prop">civicGIS</tspan>: [<tspan class="t-str">"UrbanPulse"</tspan>],
       </text>
 
       <!-- Line 13 -->
